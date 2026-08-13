@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 
 # Copies open source files that we didn't write entirely
+set -euo pipefail
 
 ROOT_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" >/dev/null && pwd )"
 cd "$ROOT_DIR"
