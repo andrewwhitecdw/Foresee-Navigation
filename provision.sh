@@ -11,6 +11,7 @@ git submodule init
 
 # deep_segmentation
 DS_DIR="$ROOT_DIR/ros_workspace/src/deep_segmentation/src/"
+mkdir -p "$DS_DIR"
 wget "https://raw.githubusercontent.com/sthalles/deeplab_v3/794f4790edb240ef537ce3dc63ef23f9c3dae0b0/metrics.py" -O "$DS_DIR/metrics.py"
 wget "https://raw.githubusercontent.com/sthalles/deeplab_v3/794f4790edb240ef537ce3dc63ef23f9c3dae0b0/network.py" -O "$DS_DIR/network.py"
 wget "https://raw.githubusercontent.com/sthalles/deeplab_v3/794f4790edb240ef537ce3dc63ef23f9c3dae0b0/train.py" -O "$DS_DIR/train.py"
